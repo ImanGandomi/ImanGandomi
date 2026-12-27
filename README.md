@@ -26,7 +26,7 @@
 <a href="https://github.com/ImanGandomi">
   <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://github.com/ImanGandomi/ImanGandomi/blob/main/Iman_Gandomi_CV.pdf">
+<a href="https://github.com/ImanGandomi/ImanGandomi.github.io/blob/main/Iman_Gandomi_CV.pdf">
   <img src="https://img.shields.io/badge/RESUME-VIEW_PDF-E34F26?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" />
 </a>
 
